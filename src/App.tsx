@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import './App.css'
 import backgroundImage from './assets/aboutme.webp';
 import GamesImage from './assets/breakout.png'
@@ -6,6 +5,7 @@ import SnaketheGame from './assets/itchio.png'
 import Tic from './assets/tic.png'
 import Three from './assets/bg-3d.png'
 import  Weather from './assets/weather.png'
+import  Plane from './assets/Plane-Ride.png'
 
 export default function Header() {
   return (
@@ -70,8 +70,22 @@ export default function Header() {
                 </div>
               </div>
             </div>
-
-            {/* Card 2: Duplicate for now (or add your Breakout game here!) */}
+                 {/* Card 2: Plane Ride */}
+                <div className="group relative w-80 bg-white/10 backdrop-blur-md rounded-2xl overflow-hidden border border-white/20 transition-all hover:scale-105">
+              <div className="aspect-video overflow-hidden" >
+                <img src={Plane} alt="Plane ride" className="w-full h-full object-cover group-hover:opacity-80 transition-opacity" />
+              </div>
+              <div className="p-4">
+                <h3 className="text-white text-xl font-bold">Plane Ride</h3>
+                <p className="text-gray-300 text-xs mt-2">Built with Phaser. Assets by Kenny's art (kenny.nl) and sound by freesound.org (freesound.org)</p>
+                <div className="flex flex-col mt-4 gap-2">
+                  <a href="https://jon-ejupi.itch.io/plane-ride" target="_blank" className="text-sm font-bold text-blue-400 hover:underline">Play on Itch.io →</a>
+                  <a href="https://github.com/Jon-Ejupi/Plane-ride" target="_blank" className="text-[10px] text-gray-400 hover:text-white transition">Github: Plane-ride</a>
+                   <a href="https://github.com/Jon-Ejupi/Plane-ride" target="_blank" className="text-[10px] text-gray-400 hover:text-white transition">Github: Plane-ride Game → </a>
+                </div>
+              </div>
+            </div>
+            {/* Card 3: Breakout game */}
             <div className="group relative w-80 bg-white/10 backdrop-blur-md rounded-2xl overflow-hidden border border-white/20 transition-all hover:scale-105">
               <div className="aspect-video overflow-hidden" >
                 <img src={GamesImage} alt="Snake the game" className="w-full h-full object-cover group-hover:opacity-80 transition-opacity" />
@@ -117,17 +131,17 @@ export default function Header() {
             My most  Importend Projects and other Projects
           </h1>
           
-          {/* THE KEY FIX: One single flex container for all cards */}
+         
           <div className="flex flex-row flex-wrap gap-8">
             
-            {/* Card 1: Snake */}
+            {/* Card 1: 3d software engine in Vanilla JS */}
             <div className="group relative w-80 bg-white/10 backdrop-blur-md rounded-2xl overflow-hidden border border-white/20 transition-all hover:scale-105">
               <div className="aspect-video overflow-hidden" >
                 <img src={Three} alt="Snake the game" className="w-full h-full object-cover group-hover:opacity-80 transition-opacity" />
               </div>
               <div className="p-4">
                 <h3 className="text-white text-xl font-bold">3D software Engine </h3>
-                <p className="text-gray-300 text-xs mt-2">A from Cratcgh 3D software Engine with 2D HTML Canvas and Vanilla JavaScript and Vector Mathamatics</p>
+                <p className="text-gray-300 text-xs mt-2">A from scratch 3D software Engine with 2D HTML Canvas and Vanilla JavaScript and Vector Mathamatics</p>
                 <div className="flex flex-col mt-4 gap-2">
                   <a href="https://3dtinyjs.netlify.app/" target="_blank" className="text-sm font-bold text-blue-400 hover:underline">Try here →</a>
                   <a href="https://github.com/Jon-Ejupi/3D-Soft-Engine-in-Vanilla-JavaScript" target="_blank" className="text-[10px] text-gray-400 hover:text-white transition">Github: 3d soft engine in Vanilla JavaScript</a>
@@ -135,7 +149,7 @@ export default function Header() {
               </div>
             </div>
 
-            {/* Card 2: Duplicate for now (or add your Breakout game here!) */}
+            {/* Card 2: Simple weather app */}
             <div className="group relative w-80 bg-white/10 backdrop-blur-md rounded-2xl overflow-hidden border border-white/20 transition-all hover:scale-105">
               <div className="aspect-video overflow-hidden" >
                 <img src={Weather} alt="Snake the game" className="w-full h-full object-cover group-hover:opacity-80 transition-opacity" />
