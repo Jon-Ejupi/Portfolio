@@ -6,6 +6,7 @@ import Tic from './assets/tic.png'
 import Three from './assets/bg-3d.png'
 import  Weather from './assets/weather.png'
 import  Plane from './assets/Plane-Ride.png'
+import Chip8 from './assets/Screenshot from 2026-05-29 15-28-07.png'
 
 export default function Header() {
   return (
@@ -79,7 +80,7 @@ export default function Header() {
                 <h3 className="text-white text-xl font-bold">Plane Ride</h3>
                 <p className="text-gray-300 text-xs mt-2">Built with Phaser. Assets by Kenny's art (kenny.nl) and sound by freesound.org (freesound.org)</p>
                 <div className="flex flex-col mt-4 gap-2">
-                  <a href="https://jon-ejupi.itch.io/plane-ride" target="_blank" className="text-sm font-bold text-blue-400 hover:underline">Play on Itch.io →</a>
+                  <a href="https://jon-ejupi.itch.io/planelay on Itch.io →" target='_blank' className="text-sm font-bold text-blue-400">Play on Itch.io</a>
                   <a href="https://github.com/Jon-Ejupi/Plane-ride" target="_blank" className="text-[10px] text-gray-400 hover:text-white transition">Github: Plane-ride</a>
                    <a href="https://github.com/Jon-Ejupi/Plane-ride" target="_blank" className="text-[10px] text-gray-400 hover:text-white transition">Github: Plane-ride Game → </a>
                 </div>
@@ -163,7 +164,20 @@ export default function Header() {
                 </div>
               </div>
             </div>
-
+              {/* Card 3: Chip-8 Emulator*/}
+            <div className="group relative w-80 bg-white/10 backdrop-blur-md rounded-2xl overflow-hidden border border-white/20 transition-all hover:scale-105">
+              <div className="aspect-video overflow-hidden" >
+                <img src={Chip8} alt="Snake the game" className="w-full h-full object-cover group-hover:opacity-80 transition-opacity" />
+              </div>
+              <div className="p-4">
+                <h3 className="text-white text-xl font-bold">Chip-8 Emulator</h3>
+                <p className="text-gray-300 text-xs mt-2">Chip-8 Emulator. Build specificly for browsers and the client side with Vanilla JS. This is a Chip-8 Emulator from the late 1970s and early 1980s. Using Registers and Emulation concepts</p>
+                <div className="flex flex-col mt-4 gap-2">
+                   <a href="https://jon-ejupi.github.io/CHIP-8-Emulator/" className="text-sm font-bold text-blue-400">Try here →</a>
+                      <a href="https://github.com/Jon-Ejupi/CHIP-8-Emulator" target="_blank" className="text-[10px] text-gray-400 hover:text-white transition">GitHub: Chip8 Emulator</a>
+                </div>
+              </div>
+            </div>
               
 
 
